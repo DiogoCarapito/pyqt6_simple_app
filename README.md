@@ -1,6 +1,6 @@
 # pyqt6_simple_app
 
-[![Github Actions Workflow](https://github.com/DiogoCarapito/pyqt6_simple_app/actions/workflows/main.yaml/badge.svg)](https://github.com/DiogoCarapito/pyqt6_simple_app /actions/workflows/main.yaml)
+[![Github Actions Workflow](https://github.com/DiogoCarapito/pyqt6_simple_app/actions/workflows/main.yaml/badge.svg)](https://github.com/DiogoCarapito/pyqt6_simple_app/actions/workflows/main.yaml)
 
 PyQt6 simple application template.
 
@@ -29,3 +29,9 @@ build the application
 ```bash
 pyinstaller --name App --onefile --windowed --icon=assets/logo.ico main.py
 ```
+
+### run
+
+```bash
+./dist/App
+````

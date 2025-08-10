@@ -11,7 +11,7 @@ from utils.utils import resource_path, quit_shortcut
 def create_app():
     app = QApplication(sys.argv)
 
-    icon_path = "icon.png"
+    icon_path = "icon.ico"
     app.setWindowIcon(QIcon(resource_path(icon_path)))
 
     window = mainWindow()
